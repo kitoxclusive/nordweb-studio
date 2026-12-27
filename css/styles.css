@@ -1015,3 +1015,28 @@ picture {
     display: block;
   }
 }
+
+/* AI Voice Agent: Fiverr-CTA und Live-Demo-Button nebeneinander, auf schmalen Karten umbrechend */
+.service-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  max-width: 100%;
+}
+
+.service-body .service-actions .btn {
+  margin-top: 0;
+  max-width: 100%;
+}
+
+.service-actions .btn-ghost {
+  border-color: var(--line-strong);
+  color: var(--ice);
+}
+
+.service-actions .btn-ghost:hover {
+  border-color: var(--cyan);
+  color: #fff;
+}
