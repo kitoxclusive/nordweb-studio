@@ -976,3 +976,42 @@ picture {
 .notfound .hero-actions {
   margin-top: 32px;
 }
+
+/* Seobility-Feinschliff: fruehere h3 in Karten, Ablauf und Rechtstexten als div mit identischer Optik */
+.card-title,
+.legal-subhead {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  margin: 0;
+  font-weight: 700;
+}
+
+.card-title {
+  font-size: 1.2rem;
+}
+
+.legal-box .legal-subhead {
+  margin: 22px 0 8px;
+  font-size: 1.05rem;
+}
+
+.legal-box .legal-subhead:first-child {
+  margin-top: 0;
+}
+
+.legal-modal-dialog .legal-subhead {
+  margin: 18px 0 8px;
+  font-size: 1.02rem;
+}
+
+.legal-modal-dialog .legal-subhead:first-child {
+  margin-top: 0;
+}
+
+/* H1-Kicker: auf schmalen Displays sauber nach dem Mittelpunkt umbrechen */
+@media (max-width: 411px) {
+  .h1-kicker-part {
+    display: block;
+  }
+}
